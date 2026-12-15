@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/harishmotamarri/Leetcode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/harishmotamarri/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0567-permutation-in-string](https://github.com/harishmotamarri/Leetcode/tree/master/0567-permutation-in-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/harishmotamarri/Leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Dynamic Programming
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/harishmotamarri/Leetcode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/harishmotamarri/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/harishmotamarri/Leetcode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/harishmotamarri/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harishmotamarri/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/harishmotamarri/Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/harishmotamarri/Leetcode/tree/master/0169-majority-element) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/harishmotamarri/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/harishmotamarri/Leetcode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/harishmotamarri/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/harishmotamarri/Leetcode/tree/master/0169-majority-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harishmotamarri/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/harishmotamarri/Leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
